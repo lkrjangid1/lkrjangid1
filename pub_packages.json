@@ -3,8 +3,8 @@
     "network_speed",
     "rar",
     "pinned_shortcuts",
-    "cutout_text_effect",
     "comic_reader",
+    "cutout_text_effect",
     "drag_split_layout",
     "duomorphsim",
     "cloudflare_bypass",
@@ -18,10 +18,10 @@
     "native_api_react_native_ios",
     "native_api_flutter_android",
     "native_api_runtime",
-    "native_api_react_native_android",
     "native_api_flutter_ios",
     "native_api_core",
     "native_api_ir",
+    "native_api_react_native_android",
     "native_api_ui",
     "native_api_android"
   ]
